@@ -9,10 +9,12 @@
     <div class="col-md-4">
         <div class="card mb-3">
             <div class="card-body">
+                <h2 class="mb-3">Listado de Citas</h2>
                 <h5>{{ cita.mascota }}</h5>
                 <p>Propietario: {{ cita.propietario }}</p>
                 <p>Especie: {{ cita.especie }}</p>
                 <p>Fecha: {{ cita.fecha }}</p>
+                <h2 class="mb-3">Listado de Citas</h2>
 
                 <a href="/editar/{{ cita.id }}" class="btn btn-warning btn-sm">Editar</a>
                 <a href="/eliminar/{{ cita.id }}" class="btn btn-danger btn-sm">Eliminar</a>
