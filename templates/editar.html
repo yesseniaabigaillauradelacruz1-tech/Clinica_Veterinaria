@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Editar Cita</h2>
+
+<form method="POST">
+    <input class="form-control mb-2" name="mascota" value="{{ cita.mascota }}" required>
+    <input class="form-control mb-2" name="propietario" value="{{ cita.propietario }}" required>
+    <input class="form-control mb-2" name="especie" value="{{ cita.especie }}">
+    <input class="form-control mb-2" name="fecha" value="{{ cita.fecha }}" required>
+
+    <button class="btn btn-primary">Actualizar</button>
+</form>
+
+{% endblock %}

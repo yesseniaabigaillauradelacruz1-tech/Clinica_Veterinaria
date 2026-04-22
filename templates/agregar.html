@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Nueva Cita</h2>
+
+<form method="POST">
+    <input class="form-control mb-2" name="mascota" placeholder="Mascota" required>
+    <input class="form-control mb-2" name="propietario" placeholder="Propietario" required>
+    <input class="form-control mb-2" name="especie" placeholder="Especie">
+    <input class="form-control mb-2" name="fecha" type="date" required>
+
+    <button class="btn btn-success">Guardar</button>
+</form>
+
+{% endblock %}
